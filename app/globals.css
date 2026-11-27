@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*
+ * Paleta Vanora: neutros cálidos, mucho aire, serif para títulos.
+ * Se exponen como utilidades de Tailwind: bg-crema, text-tinta, border-linea, etc.
+ */
+@theme inline {
+  --color-crema: #f7f4ef;
+  --color-hueso: #efeae2;
+  --color-arena: #d9cfc1;
+  --color-piedra: #8a8178;
+  --color-tinta: #1f1d1a;
+  --color-linea: #e4ddd2;
+  --color-ok: #4f6b4a;
+  --color-aviso: #9a6b25;
+  --color-error: #8c3b32;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-crema);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+}
+
+/* Estilo base para campos de formulario en toda la app */
+.campo {
+  @apply w-full border border-linea bg-white/70 px-3 py-2 text-sm outline-none transition focus:border-tinta;
+}
+
+.etiqueta {
+  @apply mb-1 block text-xs uppercase tracking-[0.15em] text-piedra;
+}
+
+.boton {
+  @apply inline-flex items-center justify-center bg-tinta px-6 py-3 text-xs uppercase tracking-[0.2em] text-crema transition hover:bg-tinta/85 disabled:cursor-not-allowed disabled:bg-piedra/50;
+}
+
+.boton-secundario {
+  @apply inline-flex items-center justify-center border border-tinta px-6 py-3 text-xs uppercase tracking-[0.2em] transition hover:bg-tinta hover:text-crema;
+}
