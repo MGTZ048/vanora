@@ -2,6 +2,8 @@
 
 **Initial Untested Product (IUP) · v1** — proyecto escolar.
 
+🔗 **En vivo:** https://vanora-six.vercel.app
+
 Vanora es una tienda en línea de ropa second hand (_finds_) con entrega en punto
 medio en **Torreón, Gómez Palacio y Lerdo**.
 
